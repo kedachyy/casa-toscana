@@ -1,0 +1,579 @@
+
+/* =================================
+   1. CONFIGURACIÓN GENERAL
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #28251f;
+    background: #faf8f3;
+}
+
+
+/* =================================
+   2. BARRA DE NAVEGACIÓN
+================================= */
+
+.navbar {
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    background: #24221e;
+}
+
+.logo {
+    color: #d6ad73;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-decoration: none;
+    font-size: 19px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #d6ad73;
+}
+
+
+/* =================================
+   3. PORTADA PRINCIPAL
+================================= */
+
+.hero {
+    min-height: 570px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 70px 10%;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 0, 0, 0.78),
+            rgba(0, 0, 0, 0.2)
+        ),
+        url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600")
+        center/cover;
+}
+
+.hero-content {
+    max-width: 620px;
+}
+
+.eyebrow {
+    color: #b88951;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    margin: 20px 0;
+    line-height: 1.1;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+
+/* =================================
+   4. BOTONES
+================================= */
+
+.button {
+    display: inline-block;
+
+    padding: 15px 25px;
+
+    background: #b88951;
+    color: white;
+
+    text-decoration: none;
+    border-radius: 4px;
+
+    font-weight: bold;
+
+    transition: background 0.3s, transform 0.3s;
+}
+
+.button:hover {
+    background: #936b3c;
+    transform: translateY(-3px);
+}
+
+
+/* =================================
+   5. SECCIÓN NOSOTROS
+================================= */
+
+.about {
+    padding: 90px 10%;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 36px;
+    margin: 20px 0;
+}
+
+.about p {
+    max-width: 650px;
+    margin: auto;
+
+    line-height: 1.8;
+    color: #777;
+}
+
+
+/* =================================
+   6. SECCIÓN DEL MENÚ
+================================= */
+
+.menu {
+    padding: 90px 10%;
+    text-align: center;
+}
+
+.menu h2 {
+    font-size: 36px;
+    margin: 20px 0;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+    margin-top: 40px;
+
+    text-align: left;
+}
+
+.menu-card {
+    background: white;
+    padding-bottom: 20px;
+
+    border-radius: 8px;
+    overflow: hidden;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+
+    transition: transform 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-5px);
+}
+
+.food-image {
+    height: 220px;
+
+    background-position: center;
+    background-size: cover;
+}
+
+.food-one {
+    background-image: url(
+        "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=800"
+    );
+}
+
+.food-two {
+    background-image: url(
+        "https://images.unsplash.com/photo-1579751626657-72bc17010498?w=800"
+    );
+}
+
+.food-three {
+    background-image: url(
+        "https://images.unsplash.com/photo-1476124369491-e7addf5db371?w=800"
+    );
+}
+
+.menu-card h3,
+.menu-card p,
+.menu-card span {
+    display: block;
+    margin: 15px 20px;
+}
+
+.menu-card h3 {
+    font-size: 20px;
+}
+
+.menu-card p {
+    color: #777;
+    line-height: 1.5;
+}
+
+.menu-card span {
+    color: #a77943;
+    font-weight: bold;
+}
+
+
+/* =================================
+   7. CONTACTO
+================================= */
+
+.contact {
+    padding: 90px 10%;
+
+    background: #24221e;
+    color: white;
+
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 36px;
+}
+
+.contact p {
+    margin: 20px 0 30px;
+}
+
+
+/* =================================
+   8. PIE DE PÁGINA
+================================= */
+
+footer {
+    background: #171613;
+    color: white;
+
+    text-align: center;
+    padding: 25px;
+}
+
+
+/* =================================
+   9. ADAPTACIÓN A CELULARES
+================================= */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        height: auto;
+
+        padding: 20px;
+
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 50px 7%;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about,
+    .menu,
+    .contact {
+        padding: 65px 7%;
+    }
+
+    .about h2,
+    .menu h2,
+    .contact h2 {
+        font-size: 28px;
+    }
+    
+
+}
+
+/* BUSCADOR DEL MENU */
+
+.menu-tools {
+    max-width: 450px;
+    margin: 30px auto;
+}
+
+.menu-tools input {
+    width: 100%;
+    padding: 16px 20px;
+
+    border: 1px solid #ddd;
+    border-radius: 6px;
+
+    font-size: 15px;
+    outline: none;
+
+    transition: border-color 0.3s;
+}
+
+.menu-tools input:focus {
+    border-color: #b88951;
+}
+
+/* =================================
+   MEJORA VISUAL - CASA TOSCANA
+================================= */
+
+/* Tipografía general */
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Títulos más elegantes */
+
+h1,
+h2,
+h3 {
+    font-family: Georgia, serif;
+    letter-spacing: -0.5px;
+}
+
+/* Navegación */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* Portada */
+
+.hero {
+    background-position: center;
+    background-size: cover;
+}
+
+.hero-content {
+    animation: aparecer 0.8s ease;
+}
+
+/* Animación de entrada */
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Tarjetas del menú */
+
+.menu-card {
+    border: 1px solid #eee9e0;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Fotografías */
+
+.food-image {
+    transition: transform 0.5s ease;
+}
+
+.menu-card:hover .food-image {
+    transform: scale(1.04);
+}
+
+/* Botones */
+
+.button {
+    box-shadow: 0 5px 15px rgba(184, 137, 81, 0.2);
+}
+
+/* Buscador */
+
+.menu-tools input {
+    background: white;
+    color: #28251f;
+}
+
+.menu-tools input:focus {
+    box-shadow: 0 0 0 3px rgba(184, 137, 81, 0.15);
+}
+
+/* =====================================
+   RESPONSIVE DESIGN - CASA TOSCANA
+===================================== */
+
+/* TABLETAS */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        padding: 0 4%;
+    }
+
+    .hero {
+        padding: 60px 7%;
+    }
+
+    .menu,
+    .about,
+    .contact {
+        padding: 70px 6%;
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* CELULARES */
+
+@media (max-width: 700px) {
+
+    /* Navegación */
+
+    .navbar {
+        height: auto;
+        padding: 20px 15px;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    nav {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    /* Portada */
+
+    .hero {
+        min-height: 480px;
+        padding: 50px 7%;
+        background-position: center;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    h1 {
+        font-size: 39px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    /* Secciones */
+
+    .about,
+    .menu,
+    .contact {
+        padding: 60px 7%;
+    }
+
+    .about h2,
+    .menu h2,
+    .contact h2 {
+        font-size: 29px;
+    }
+
+    /* Tarjetas */
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .food-image {
+        height: 230px;
+    }
+
+    /* Buscador */
+
+    .menu-tools {
+        width: 100%;
+    }
+
+    .menu-tools input {
+        font-size: 16px;
+    }
+
+    /* Botones */
+
+    .button {
+        padding: 14px 20px;
+        font-size: 14px;
+    }
+
+}
+
+/* CELULARES PEQUEÑOS */
+
+@media (max-width: 380px) {
+
+    h1 {
+        font-size: 32px;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+}
